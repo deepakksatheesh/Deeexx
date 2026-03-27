@@ -1,0 +1,31 @@
+nav,
+div {
+    font-family: arial, sans-serif;
+}
+
+#main {
+    border: 1px solid red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 80%;
+    border: none;
+    margin: auto;
+    gap: 15px;
+}
+
+.card {
+    border: 0.1px solid black;
+    height: 50px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px gray;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 33.33%;
+    font-size: large;
+    padding-left: 20px;
+    padding-right: 20px;
+}

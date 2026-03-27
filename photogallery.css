@@ -1,0 +1,54 @@
+#PH{
+    border: 2px solid rgb(27, 17, 230);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(22, 19, 203);
+    color: white;
+    height: 80px;
+    width: 100%;
+    /* background-image: linear-gradient(red, white); */
+    
+}
+#header{    
+    position: sticky;
+    top:0px;
+    /* border: 2px solid red; */
+    color: black;
+    /* background-color:white; */
+    display: flex;
+    justify-content: center;
+    
+    justify-content: space-evenly;
+    height: 110%;
+    width: 100%; 
+    size: 2px;
+    background-image: linear-gradient(rgb(43, 21, 208), white);
+    
+}
+.gallery{
+display:grid;
+grid-template-columns: repeat(3, 200px);
+gap:15px;
+justify-content:center;
+margin-top:20px;
+}
+
+.gallery img{
+width:200px;
+height:150px;
+border-radius:8px;
+box-shadow:0 0 5px gray;
+}
+.space{
+    height: 10px;
+    width: 100%;
+
+}
+.phg{
+    /* border: 2px solid red;  */
+    
+}
+b:hover{
+    color: white
+}
